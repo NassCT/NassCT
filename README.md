@@ -11,7 +11,7 @@
 - 🤷‍♀️ Je crée des petits projets tels que [![Shobot](https://img.shields.io/badge/Shobot-black?style=flat-square&logo=discord)](https://github.com/NassCT/Shobot) [![ShoCat](https://img.shields.io/badge/IA-ShoCat-24665c?style=flat-square)](https://github.com/NassCT/ShoCat)
 - 🧠 Je suis en train d'étudier ![React](https://img.shields.io/badge/React-2f3030?style=flat-square&logo=react) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-2f3030?style=flat-square&logo=tailwind-css) ![Node.js](https://img.shields.io/badge/Node.js-2f3030?style=flat-square&logo=node.js)
 
-<div> <a href="https://www.linkedin.com/in/nassim-chantout-990aa7260" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
+<div> <img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
 <a href="https://www.cnassim.com" target="_blank">
   <img src="https://img.shields.io/badge/portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfolio">
 </a>
