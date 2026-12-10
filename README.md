@@ -1,69 +1,96 @@
-# <div align="center"> <img src="https://raw.githubusercontent.com/NassCT/NassCT/main/assets/header_up.svg" width="100%" /> </div>
-
-### <div align="center"> [![Typing SVG](https://readme-typing-svg.demolab.com/?font=Roboto&weight=900&size=35&duration=3000&pause=700&color=8F00FF&center=true&vCenter=true&repeat=false&random=false&width=650&height=90&reapet=true&lines=Salut+👋,+Je+suis+NassCT;🌐Web+Developer;📚Aime+apprendre+de+nouvelle+choses)](https://git.io/typing-svg)
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=NassCT&label=Profile%20views&color=0e75b6&style=flat" alt="NassCT" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=NassCT&theme=radical" alt="NassCT" /></a> </p>
-
-- 🔭 Je travaille sur [Association](https://github.com/NassCT/Association)
-- 🤝 Je collabore actuellement sur [SGRC](https://github.com/y28lyn/sgrc)
-- 🔋 J'améliore mon [Portfolio](https://www.cnassim.com)
-- 🤷‍♀️ Je crée des petits projets tels que [![Shobot](https://img.shields.io/badge/Shobot-black?style=flat-square&logo=discord)](https://github.com/NassCT/Shobot) [![ShoCat](https://img.shields.io/badge/IA-ShoCat-24665c?style=flat-square)](https://github.com/NassCT/ShoCat)
-- 🧠 Je suis en train d'étudier ![React](https://img.shields.io/badge/React-2f3030?style=flat-square&logo=react) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-2f3030?style=flat-square&logo=tailwind-css) ![Node.js](https://img.shields.io/badge/Node.js-2f3030?style=flat-square&logo=node.js)
-
-<div> <img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
-<a href="https://www.cnassim.com" target="_blank">
-  <img src="https://img.shields.io/badge/portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfolio">
-</a>
-</div><h3 align="left">Qu'est ce je fais ?</h3>
-<p align="left">
-<a href="https://discord.com/users/354996937868705793" target="_blank">
-  <img src="https://discord.c99.nl/widget/theme-3/354996937868705793.png" style="border-radius:10px">
-</a>
-
-</p>
-
-<h3 align="left">Langages et Outils :</h3>
-<p align="left">
-<img src="https://raw.githubusercontent.com/NassCT/NassCT/main/assets/tailwind.svg" alt="Tailwindcss" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/NassCT/NassCT/main/assets/cs.svg" alt="Csharp" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/NassCT/NassCT/main/assets/js.svg" alt="Javascript" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/NassCT/NassCT/main/assets/py.svg" alt="Python" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/NassCT/NassCT/main/assets/php.svg" alt="PHP" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/NassCT/NassCT/main/assets/ts.svg" alt="Typescript" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/NassCT/NassCT/main/assets/html.svg" alt="HTML" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/NassCT/NassCT/main/assets/react.svg" alt="React" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/NassCT/NassCT/main/assets/nodejs.svg" alt="NodeJs" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/NassCT/NassCT/main/assets/mysql.svg" alt="Mysql" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/NassCT/NassCT/main/assets/mongo.svg" alt="Mongodb" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/NassCT/NassCT/main/assets/orcale.svg" alt="Oracle" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/NassCT/NassCT/main/assets/heroku.svg" alt="Heroku" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/NassCT/NassCT/main/assets/docker.svg" alt="Docker" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/NassCT/NassCT/main/assets/aws.svg" alt="Amazon Web Services" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/NassCT/NassCT/main/assets/dotnet.svg" alt="Dot Net" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/NassCT/NassCT/main/assets/ps.svg" alt="Photoshop" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/NassCT/NassCT/main/assets/figma.svg" alt="Figma" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/NassCT/NassCT/main/assets/ai.svg" alt="Adobe Illustrator" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/NassCT/NassCT/main/assets/unity.svg" alt="Unity" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/NassCT/NassCT/main/assets/git.svg" alt="Git" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/NassCT/NassCT/main/assets/linux.svg" alt="Linux" width="40" height="40"/>
-
-</p>
-
-<h3 align="left">Stars</h3>
-<img align="left" height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NassCT&layout=compact&theme=radical" alt=NassCT />
-
-<p>&nbsp;<img align="center" height="180em" src="https://github-readme-stats.vercel.app/api?username=NassCT&show_icons=true&locale=en&theme=radical" alt="NassCT" /></p>
-
-<img src="https://raw.githubusercontent.com/NassCT/NassCT/main/assets/line.gif"><h3 align="center">Statistiques</h3>
-
 <div align="center">
-<a href="https://github.com/NassCT">
-<img align="center" src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=NassCT&theme=2077" height="180em" />
-<img align="center" src="http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=NassCT&theme=2077" height="180em" />
-<img align="center" src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=NassCT&theme=2077" height="180em" />
-<img align="center" src="http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=NassCT&theme=2077" height="180em" />
-<img align="center" src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=NassCT&theme=2077" height="180em" />
+  <img src="https://raw.githubusercontent.com/NassCT/NassCT/main/assets/header_up.svg" width="100%" />
+
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com/?font=Roboto&weight=900&size=34&duration=3000&pause=800&color=8F00FF&center=true&vCenter=true&width=700&height=80&lines=Salut,+moi+c'est+NassCT;D%C3%A9veloppeur+web+%26+logiciel;Inazuma+Eleven+Recomp;Bots+Discord+%C2%B7+Rust+%C2%B7+React" alt="Salut, moi c'est NassCT" /></a>
+
+  <br>
+  <a href="https://discord.com/users/354996937868705793"><img src="https://statusbanner.com/banner/aurora-glass/354996937868705793.svg?animatedAvatar=1&compact=1&radius=40&profileBackground=1" alt="Statut Discord" /></a>
+
+  <p>
+    <a href="https://discord.com/users/354996937868705793"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+    <img src="https://komarev.com/ghpvc/?username=NassCT&label=Vues&color=8F00FF&style=for-the-badge" alt="Vues du profil" />
+  </p>
+
+  <p>
+    <a href="#projet-actuel--inazuma-eleven-recomp">Projet actuel</a> ·
+    <a href="#autres-projets">Autres projets</a> ·
+    <a href="#stack">Stack</a> ·
+    <a href="#statistiques">Statistiques</a>
+  </p>
+
+  <sub><b>Français</b> · <a href="README.en.md">English</a></sub>
 </div>
 
-<img src="https://raw.githubusercontent.com/NassCT/NassCT/main/assets/header_bottom.svg" />
+<img src="https://raw.githubusercontent.com/NassCT/NassCT/main/assets/line.gif" width="100%" />
+
+## Projet actuel : Inazuma Eleven Recomp
+
+<p align="center">
+  <a href="https://github.com/NassCT/ie-recomp"><img src="https://raw.githubusercontent.com/NassCT/ie-recomp/dev/docs/media/logo.png" width="110" alt="IE Recomp" /></a>
+</p>
+
+<p align="center"><b>Inazuma Eleven, en natif sur PC.</b><br>Le jeu DS reconstruit pour ton ordinateur à partir de ta propre cartouche : plus net, plus fluide, moddable.</p>
+
+<p align="center">
+  <a href="https://github.com/NassCT/ie-recomp/releases/latest"><img src="https://img.shields.io/github/v/release/NassCT/ie-recomp?style=for-the-badge&label=Télécharger&color=8F00FF" alt="Télécharger" /></a>
+  <img src="https://img.shields.io/badge/Windows_10_%7C_11-0078d4?style=for-the-badge&logo=windows&logoColor=white" alt="Windows" />
+  <img src="https://img.shields.io/badge/Linux-AppImage_bêta-2f3030?style=for-the-badge&logo=linux&logoColor=white" alt="Linux" />
+  <a href="https://github.com/NassCT/ie-recomp"><img src="https://img.shields.io/github/stars/NassCT/ie-recomp?style=for-the-badge&color=fbbf24" alt="Stars" /></a>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/NassCT/ie-recomp/dev/docs/media/compare-field-recomp.webp" width="640" alt="Ehime en 3D nette dans une fenêtre 16:9" />
+  <br><sub>Ehime dans IE Recomp : 3D ×4, SMAA, texte HD, affichage 16:9.</sub>
+</p>
+
+- **Une image plus nette** : 3D jusqu'à ×10 la résolution de la DS (proche de la 4K), SMAA, FXAA, AMD FSR 1 et texte HD.
+- **Ton écran, ta disposition** : 16:9, ultra-large 21:9, empilé, côte à côte ou un seul écran.
+- **Un launcher pensé pour le jeu** : sauvegardes, éditeur de sauvegardes et de jeu, mods, succès, galerie, musiques.
+- **4 langues** : français, anglais, italien et japonais. *Inazuma Eleven 2* jouable, *Inazuma Eleven* en préversion.
+
+<p align="center">
+  <a href="https://github.com/NassCT/ie-recomp"><b>Le projet</b></a> ·
+  <a href="https://github.com/NassCT/ie-recomp-engine">Le moteur</a> ·
+  <a href="https://discord.gg/wWQhqh8KJU">Le Discord</a>
+</p>
+
+> [!NOTE]
+> Aucun fichier du jeu n'est fourni ni téléchargé : IE Recomp se construit uniquement à partir de **ta propre cartouche**.
+
+<img src="https://raw.githubusercontent.com/NassCT/NassCT/main/assets/line.gif" width="100%" />
+
+## Autres projets
+
+| Projet | Ce que c'est | Stack |
+| --- | --- | --- |
+| **Ratamat** | Bot Discord avec IA, niveaux, XP vocale et rôles d'activité | ![Node.js](https://img.shields.io/badge/Node.js-2f3030?style=flat-square&logo=node.js) ![MariaDB](https://img.shields.io/badge/MariaDB-2f3030?style=flat-square&logo=mariadb) |
+| **Uberpocket** | App de gestion financière : web, Windows et Android | ![React](https://img.shields.io/badge/React-2f3030?style=flat-square&logo=react) ![Tauri](https://img.shields.io/badge/Tauri-2f3030?style=flat-square&logo=tauri) |
+| [**Save Garage**](https://github.com/NassCT/save-garage) | Éditeur de sauvegardes open source pour GTA VI | ![Python](https://img.shields.io/badge/Python-2f3030?style=flat-square&logo=python) |
+| [**StremioPlus**](https://github.com/NassCT/stremio-plus) | Client Stremio amélioré | ![TypeScript](https://img.shields.io/badge/TypeScript-2f3030?style=flat-square&logo=typescript) ![Rust](https://img.shields.io/badge/Rust-2f3030?style=flat-square&logo=rust) |
+| [**Claudecord**](https://github.com/NassCT/claudecord) | Thème aux couleurs de Discord pour l'app Claude | ![CSS](https://img.shields.io/badge/CSS-2f3030?style=flat-square&logo=css) |
+| [**DiscordJS Bot Template**](https://github.com/NassCT/DiscordJS-Bot-Template-V14) | Base de bot discord.js v14 | ![JavaScript](https://img.shields.io/badge/JavaScript-2f3030?style=flat-square&logo=javascript) |
+
+## Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,nodejs,rust,c,cs,dotnet,python,php&theme=dark" alt="Langages et frameworks" />
+  <br>
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,docker,linux,git,github,githubactions,aws,figma,ps,ai,unity&theme=dark" alt="Outils" />
+</p>
+
+<img src="https://raw.githubusercontent.com/NassCT/NassCT/main/assets/line.gif" width="100%" />
+
+## Statistiques
+
+<p align="center">
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=NassCT&theme=2077" alt="Statistiques" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=NassCT&theme=2077" alt="Langages les plus utilisés" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=NassCT&theme=radical&hide_border=true&locale=fr" alt="Série de contributions" />
+</p>
+<p align="center">
+  <img src="https://ghchart.rshah.org/8F00FF/NassCT" width="100%" alt="Contributions de l'année" />
+</p>
+
+<img src="https://raw.githubusercontent.com/NassCT/NassCT/main/assets/header_bottom.svg" width="100%" />
