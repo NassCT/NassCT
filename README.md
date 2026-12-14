@@ -32,10 +32,15 @@
 <p align="center"><b>Inazuma Eleven, en natif sur PC.</b><br>Le jeu DS reconstruit pour ton ordinateur à partir de ta propre cartouche : plus net, plus fluide, moddable.</p>
 
 <p align="center">
-  <a href="https://github.com/NassCT/ie-recomp/releases/latest"><img src="https://img.shields.io/github/v/release/NassCT/ie-recomp?style=for-the-badge&label=Télécharger&color=8F00FF" alt="Télécharger" /></a>
-  <img src="https://img.shields.io/badge/Windows_10_%7C_11-0078d4?style=for-the-badge&logo=windows&logoColor=white" alt="Windows" />
-  <img src="https://img.shields.io/badge/Linux-AppImage_bêta-2f3030?style=for-the-badge&logo=linux&logoColor=white" alt="Linux" />
-  <a href="https://github.com/NassCT/ie-recomp"><img src="https://img.shields.io/github/stars/NassCT/ie-recomp?style=for-the-badge&color=fbbf24" alt="Stars" /></a>
+  <a href="https://github.com/NassCT/ie-recomp/releases/latest"><img src="https://raw.githubusercontent.com/NassCT/ie-recomp/main/assets/badges/telecharger.svg" alt="Télécharger IE Recomp" /></a>
+  <img src="https://raw.githubusercontent.com/NassCT/ie-recomp/main/assets/badges/windows-10-11-0078d4.svg" alt="Windows 10 et 11" />
+  <img src="https://raw.githubusercontent.com/NassCT/ie-recomp/main/assets/badges/linux-teste-fr.svg" alt="Linux : AppImage, testé" />
+  <img src="https://raw.githubusercontent.com/NassCT/ie-recomp/main/assets/badges/macos-teste-fr.svg" alt="macOS : testé sur Apple silicon" />
+  <a href="https://github.com/NassCT/ie-recomp/releases/latest"><img src="https://raw.githubusercontent.com/NassCT/ie-recomp/main/assets/badges/virustotal-verifie-394eff.svg" alt="VirusTotal : chaque version vérifiée" /></a>
+  <a href="https://discord.gg/wWQhqh8KJU"><img src="https://raw.githubusercontent.com/NassCT/ie-recomp/main/assets/badges/discord-rejoindre-5865f2.svg" alt="Rejoindre le Discord" /></a>
+</p>
+<p align="center">
+  <a href="https://recomplauncher.com/game/ie-recomp"><picture><source media="(prefers-color-scheme: dark)" srcset="https://recomplauncher.com/assets/press/launcher/badge-light.svg"><img alt="Disponible sur RecompLauncher" src="https://recomplauncher.com/assets/press/launcher/badge-dark.svg" height="44"></picture></a>
 </p>
 
 <p align="center">
@@ -45,8 +50,8 @@
 
 - **Une image plus nette** : 3D jusqu'à ×10 la résolution de la DS (proche de la 4K), SMAA, FXAA, AMD FSR 1 et texte HD.
 - **Ton écran, ta disposition** : 16:9, ultra-large 21:9, empilé, côte à côte ou un seul écran.
-- **Un launcher pensé pour le jeu** : sauvegardes, éditeur de sauvegardes et de jeu, mods, succès, galerie, musiques.
-- **4 langues** : français, anglais, italien et japonais. *Inazuma Eleven 2* jouable, *Inazuma Eleven* en préversion.
+- **Un launcher pensé pour le jeu** (Windows, Linux et macOS) : sauvegardes, éditeur de sauvegardes et de jeu, mods, succès, galerie, musiques.
+- **4 langues** : français, anglais, italien et japonais. *Inazuma Eleven* et *Inazuma Eleven 2* (Tempête de Feu et Tempête de Glace) jouables jusqu'au générique.
 
 <p align="center">
   <a href="https://github.com/NassCT/ie-recomp"><b>Le projet</b></a> ·
